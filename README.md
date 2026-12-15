@@ -1,6 +1,8 @@
 <!-- mcp-name: io.github.zoeb-nomi/gst-tax-mcp -->
 # gst-tax-mcp
 
+By [Zoeb Nomi](https://www.zoebnomi.com/?utm_source=github&utm_medium=readme&utm_campaign=gst-tax-mcp), AI product manager. An MCP server that gives an AI agent nine deterministic Indian GST tools. More of his public work is at [zoebnomi.com](https://www.zoebnomi.com/?utm_source=github&utm_medium=readme&utm_campaign=gst-tax-mcp).
+
 ## Try it
 
 ```bash
